@@ -1,0 +1,8 @@
+{
+  "name": "AI-Powered Privacy Gateway for Enterprise LLMs",
+  "description": "Protect sensitive personal information before sending prompts to LLMs by detecting, anonymizing, and restoring PII.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
